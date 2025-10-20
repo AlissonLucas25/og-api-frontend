@@ -1,0 +1,5 @@
+# Copie este conteúdo para um arquivo .env na pasta dog-api-frontend
+
+GENERATE_SOURCEMAP=false
+SKIP_PREFLIGHT_CHECK=true
+
